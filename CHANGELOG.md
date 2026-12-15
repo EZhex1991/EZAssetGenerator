@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Fixed nested property drawers keeping a stale target after Undo, prefab revert or script assignment, which could apply edits to the previously referenced object.
+
 ## [1.0.2] - 2026-11-24
 
 ### Changed
